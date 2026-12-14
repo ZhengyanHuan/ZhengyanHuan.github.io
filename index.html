@@ -84,7 +84,22 @@
     }
 
     .hero {
+      display: flex;
+      align-items: center;
+      gap: 132px;
       padding: 34px 0;
+    }
+
+    .hero-content {
+      min-width: 0;
+    }
+
+    .profile-photo {
+      display: block;
+      flex-shrink: 0;
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
     }
 
     h1,
@@ -271,7 +286,15 @@
       }
 
       .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 24px;
         padding: 30px 0;
+      }
+
+      .profile-photo {
+        width: 180px;
+        height: 180px;
       }
 
       main section {
@@ -305,25 +328,33 @@
 
     <main id="top">
       <div class="hero">
-        <div>
+        <div class="hero-content">
           <h1>Zhengyan Huan</h1>
           <p class="affiliation">
             Department of Electrical and Computer Engineering, Tufts University
           </p>
+
+          <div class="contact-list" aria-label="Contact links">
+            <a href="mailto:zhengyan.huan@tufts.edu">Email</a>
+            <a
+              href="documents/zhengyan-huan-cv.pdf"
+              target="_blank"
+              rel="noopener"
+            >CV</a>
+            <a href="https://github.com/ZhengyanHuan">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=G3R5HxgAAAAJ&amp;hl=en">
+              Google Scholar
+            </a>
+          </div>
         </div>
 
-        <div class="contact-list" aria-label="Contact links">
-          <a href="mailto:zhengyan.huan@tufts.edu">Email</a>
-          <a
-            href="documents/zhengyan-huan-cv.pdf"
-            target="_blank"
-            rel="noopener"
-          >CV</a>
-          <a href="https://github.com/ZhengyanHuan">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=G3R5HxgAAAAJ&amp;hl=en">
-            Google Scholar
-          </a>
-        </div>
+        <img
+          class="profile-photo"
+          src="images/zhengyan-huan-photo.jpeg"
+          alt="Zhengyan Huan at a NeurIPS poster presentation"
+          width="220"
+          height="220"
+        >
       </div>
 
       <section id="about">
